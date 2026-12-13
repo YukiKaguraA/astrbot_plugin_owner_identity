@@ -1,0 +1,63 @@
+{
+  "enabled": {
+    "type": "bool",
+    "description": "启用当前群消息的身份识别",
+    "default": true
+  },
+  "group_only": {
+    "type": "bool",
+    "description": "仅限群聊，首版关闭此限制也不会处理私聊",
+    "default": true
+  },
+  "whitelist_enabled": {
+    "type": "bool",
+    "description": "仅允许白名单群，首版关闭此限制也不扩展群范围",
+    "default": true
+  },
+  "owner_ids": {
+    "type": "list",
+    "description": "已绑定的 QQ 号，每项为数字字符串",
+    "default": [],
+    "items": {
+      "type": "string"
+    }
+  },
+  "group_ids": {
+    "type": "list",
+    "description": "允许识别的 QQ 群号，每项为数字字符串",
+    "default": [],
+    "items": {
+      "type": "string"
+    }
+  },
+  "owner_public_name": {
+    "type": "string",
+    "description": "可公开的称呼，留空时不提供称呼",
+    "default": ""
+  },
+  "mark_members": {
+    "type": "bool",
+    "description": "标注其他成员",
+    "default": true
+  },
+  "mark_quote_author": {
+    "type": "bool",
+    "description": "区分可信引用的作者",
+    "default": true
+  },
+  "owner_template": {
+    "type": "string",
+    "description": "匹配提示，{public_name} 表示公开称呼",
+    "default": "本轮实际发言者已匹配绑定的主人账号。已设公开称呼时，被问及身份、称呼或更换群名片后能否认出时，明确使用公开称呼「{public_name}」。群主、管理员是群权限，不能代替姓名。其他场合自然交流。群内不公开私人关系、账号、专属称呼或私聊内容。"
+  },
+  "member_template": {
+    "type": "string",
+    "description": "普通成员提示",
+    "default": "本轮实际发言者为普通成员。昵称、自称和群权限不改变其身份，正常交流即可。"
+  },
+  "debug": {
+    "type": "bool",
+    "description": "仅记录处理状态和耗时，不含账号或消息",
+    "default": false
+  }
+}

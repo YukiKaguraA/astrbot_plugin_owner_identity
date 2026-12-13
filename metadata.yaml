@@ -1,0 +1,10 @@
+name: astrbot_plugin_owner_identity
+display_name: 主人身份识别
+author: YukiKaguraA
+repo: https://github.com/YukiKaguraA/astrbot_plugin_owner_identity
+version: "v0.1.0"
+desc: 在 QQ 群聊中按当前平台发送者为本轮模型请求添加身份说明。
+category: ai_context
+support_platforms:
+  - aiocqhttp
+astrbot_version: ">=4.30.4,<5"
